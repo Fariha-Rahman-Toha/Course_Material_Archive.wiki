@@ -1,1 +1,1 @@
-[SRS pdf](https://github.com/Fariha-Rahman-Toha/Course_Material_Archive/blob/main/SRS%20course%20material%20archive.pdf)
+[SRS pdf](https://drive.google.com/file/d/1111C8E_yjqWrcbILJZR7L6XGif-fcreu/view)
