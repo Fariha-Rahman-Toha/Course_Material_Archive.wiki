@@ -43,7 +43,9 @@ The course material archive for the department of ICT is a web-based application
 <h2><b>2.1 Product Perspective</h2></b><br>
 The Course Material Archive will serve as a central collection point for course materials, homework tasks, questionnaires from prior years, and other academic files and documents categorized by various courses under their associated faculties. Additionally, students will have the option of adding resources and information to the system as they see fit. This product is designed to help students and teachers by creating a learning environment that will enable them to consistently acquire study resources as needed and contribute to improving the learning environment. This is a self-contained product concept aimed at easy sharing and availability of resources to aid learning by making study resources available for pertinent people without charge under the same department of our university throughout time.<br>
 <h2>2.2 Product Functions</h2><br>
-<br><img src="https://drive.google.com/file/d/1WNRxCnjHeAKqCZ3hasD478g30wenbi4v/view?usp=sharing" alt="Product Function Users">
+<br>
+<img src="https://user-images.githubusercontent.com/110101899/185482666-c541f9a5-e526-4d63-9ec9-651edf7dd0ac.jpg" alt="product function user">
+ <br>
 
 <b>Fig.2.1: The major users who perform product functions</b><br>
 The system handles some fundamental file activities like uploading and downloading files, providing users with unique IDs upon account setup, and doing text searches to locate items. Additionally, based on different sorts of users, various types of functions can be carried out in the following ways-<br>
