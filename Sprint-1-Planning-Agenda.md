@@ -1,7 +1,6 @@
-<h3> Date: 14-September-2022 </h3>
-<h3> Time: 09:00 PM </h3>
-<h3> Platform used: ZOOM </h3>
-<h3> Agenda </h3>
+<h3> Date: </h3> 14-September-2022
+<h3> Time: </h3> 09:00 PM 
+<h3> Platform used: </h3> ZOOM 
 <hr style="color:black;">
 <ul type="disc">
 <li> <b>Goal of the Sprint</b> </li> <br>
