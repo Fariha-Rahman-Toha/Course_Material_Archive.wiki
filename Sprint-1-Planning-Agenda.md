@@ -14,12 +14,12 @@
 <li> Check responsiveness and look for fixation </li>
 </ul>
 <br>
-============================================================================================================
+==============================================================================
 <br>
 <li><b> Team Availability</b> </li>
 All the members were available for completion of respective parts. 
 <br>
-============================================================================================================
+==============================================================================
 <br>
 <li><b> Information Update/ Reminder </b></li><br>
 <ul type="circle">
@@ -28,7 +28,7 @@ All the members were available for completion of respective parts.
 <li> Everyone should be able to use git, github's wiki </li>
 </ul>
 <br>
-============================================================================================================
+==============================================================================
 <br>
 <li><b> General Items </b></li><br>
 <ul type="circle">
@@ -40,7 +40,7 @@ All the members were available for completion of respective parts.
 <li> Allocate one or two members to check documentation tools. Allocated members must come up with at least two coding standards.</li>
 </ul>
 <br>
-============================================================================================================
+==============================================================================
 <br>
 <li><b> Goal for upcoming sprint</b></li>
 <br>
