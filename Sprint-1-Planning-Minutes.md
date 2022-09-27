@@ -1,5 +1,4 @@
-<h3>Sprint 1 Planning Minutes</h3> 
-<hr>
+<br>
 <b> Date/Platform </b>: 14-September-2022, ZOOM<br>
 <b>Attendees</b>: Khadiza Akter (KA), Fabiha Kabir Aishwarya(FK), Fariha Rahman Toha (FT), Tasfia Zaima(TZ)<br>
 <b>Start Time</b>: 9:00 PM<br>
