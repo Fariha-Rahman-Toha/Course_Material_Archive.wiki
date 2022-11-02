@@ -134,14 +134,12 @@ The Course Material Archive software will store course materials online for an a
 There will be login options for Teachers, students and admin. A comment box will appear each time for system login. The students will have to mention their ID no. each time for access verifications. The teachers will have to give their unique passwords to maintain the security of the system. In this way each individuals will have their own account to avoid any unexpected entry in the system.<br>
 <b>Access File</b><br>
 Both students and teachers will able to view, upload and download files under their specific sections. An extra advantage is given to teachers to keep certain files as private (hidden from other users). This feature will allow the teachers to upload confidential files such as exam questions beforehand but keep it out of reach of the students. So teachers have the option to upload a file with customized privacy settings while the students are only allowed to upload a file publicly.<br>
-<b>Creating New Courses</b><br>
-The teachers will have the full authority to create a new course. Once a file is created all the necessary sections will be automatically generated such as course outline, lecture slides, books, exercises, assignments, previous year questions etc. The teachers and students will then just have to upload files under those sections which makes the work time efficient.<br>
 <b>Updating Existing Course</b><br>
 The Teachers are allowed to update or delete (purging) an existing course as per his/her requirements. A single course can be accessed by multiple faculty members since the courses are being conducted by different instructor on different semesters. It is kept under consideration that the update made by a certain course teacher does not clash with that of another course teacher. Inconsistencies are corrected if such case arises. <br>
 <b>Restoring</b> <br>
 The course contents can be recovered and from an existing blackboard course archive file. The course archive files are originated from secondary storage or the central blackboard archive storage. <br>
 <b>Search Criteria</b><br>
-To access the materials as quick as possible, a search bar is added at the top. The user can either search the course name, course code or the Course lecturer's name in order to jump to a course section directly. Also by searching by student's name the files uploaded in the system by that particular student will appear in the search bar.<br>
+To access the materials as quick as possible, a search bar might be added at the top. The user can either search the course name, or the relevant notices in order to jump to a course section directly. Also by searching by student's name the files uploaded in the system by that particular student will appear in the search bar.<br>
 <h1>5.Other Non-functional Requirements</h1>
 <h2>5.1 Performance Requirement</h2>
 <ol type='1'>
